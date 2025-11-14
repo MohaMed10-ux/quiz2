@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Application de Quiz</title>
+    <link rel="stylesheet" href="timer2.css">
+</head>
+<body>
+    <div class="quiz-container">
+        <!-- Page d'accueil -->
+        <div id="home" class="screen">
+            <h1>Quiz Application</h1>
+            <button id="startQuiz">Commencer le Quiz</button>
+        </div>
+
+        <!-- Règles du Quiz -->
+        <div id="rules" class="screen hidden">
+            <h2>Règles du Quiz</h2>
+            <p>Vous avez 15 secondes pour répondre à chaque question.</p>
+            <button id="startGame">Commencer</button>
+            <button id="goBack">Retour</button>
+        </div>
+
+        <!-- Interface du Quiz -->
+        <div id="quiz" class="screen hidden">
+            <div class="header">
+                <span id="timer">15</span>
+                <span id="progress">Question 1/5</span>
+            </div>
+            <h3 id="question">Question</h3>
+            <div id="options" class="options"></div>
+        </div>
+
+        <!-- Résultats -->
+        <div id="results" class="screen hidden">
+            <h2>Résultats</h2>
+            <p id="score">Votre score : 0/5</p>
+            <button id="replay">Rejouer</button>
+            <button id="exit">Quitter</button>
+        </div>
+    </div>
+
+    <script src="timer.js"></script>
+</body>
+</html>
